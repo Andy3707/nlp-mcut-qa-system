@@ -42,10 +42,10 @@
 
 
 ### Week 10: 從計數到向量：關鍵字檢索 vs 語意檢索
-- [x] 所有 7 個 `TODO` 檢查都通過，notebook **保留輸出**並存檔
+- [ ] 所有 7 個 `TODO` 檢查都通過，notebook **保留輸出**並存檔
 - [ ] 反思 3 題已作答
 - [ ] `week10_retrieval_comparison.json` 已產生
-- [ ] `requirements.txt` 和 `.gitignore` 已更新（由 `10_0_setup.ipynb` 自動完成）
+- [x] `requirements.txt` 和 `.gitignore` 已更新（由 `10_0_setup.ipynb` 自動完成）
 - [x] `AI_USAGE.md` 已新增 **Week 10** 段落：今天哪些地方問了 AI、AI 的回答哪裡正確或錯誤、你如何查證
 - [x] `README.md` 已更新：新增 **Week 10** 的說明（本週完成的內容、新增的檔案）
 - [x] commit & push，並**打開 GitHub 網頁確認**檔案已經上傳
