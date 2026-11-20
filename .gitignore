@@ -49,3 +49,5 @@ data/processed/*
 # Week 10：模型與向量檔不上傳
 models/
 data/embeddings/
+02_Data_Ingestion_completed.ipynb
+01_Data_Injestion.ipynb
