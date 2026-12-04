@@ -58,3 +58,5 @@ data/processed_v2_800/
 
 # Week 12
 data\processed_v2
+
+.env
