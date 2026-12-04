@@ -64,3 +64,11 @@
   | D 依條文+標題 |0.71|0.88|
 - [x] **自己出題**：2 題，看 A、B、D 的排名
 
+
+### Week 13: API key 設定與檢查
+- [x] 確認 `.env` 已加入 `.gitignore`，避免 API key 被上傳至 GitHub
+- [x] 更新 `requirements.txt`，加入 `openai` 與 `python-dotenv`
+- [x] 完成 API key 讀取與 Groq 語言模型呼叫檢查
+- [x] 直接詢問校規問題並完成反思，理解回答前先檢索條文的重要性
+- [x] 完成 `AI_USAGE.md` Week 13 段落與 `week13_api_check.json`
+
