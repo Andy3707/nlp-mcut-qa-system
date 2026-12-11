@@ -72,3 +72,11 @@
 - [x] 直接詢問校規問題並完成反思，理解回答前先檢索條文的重要性
 - [x] 完成 `AI_USAGE.md` Week 13 段落與 `week13_api_check.json`
 
+
+### Week 14: RAG Pipeline
+- [x] **檢索 R**：retrieve，用第 12 週的索引（策略 D）取前 5 名
+- [x] **組合提示 A**：build_prompt，只送中文 embed_text
+- [x] **生成 G**：Groq openai/gpt-oss-120b，引用條號、找不到就說找不到
+- [x] **11 題測試**：答對 8 / 8，校規沒有時說找不到 3 / 3
+- [x] **自己出 3 題並親自查證**
+- [x] （自學，12/27 前）Streamlit 網頁介面 app/app.py
